@@ -1,0 +1,388 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#10090d">
+
+<title>Untuk Seseorang yang Istimewa ❤️</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    --pink: #ff8da8;
+    --red: #a52a4b;
+    --white: #fff5f7;
+}
+
+body {
+    font-family: 'Georgia', serif;
+    color: var(--white);
+    min-height: 100vh;
+    background: #10090d;
+    overflow-x: hidden;
+}
+
+/* BACKGROUND FOTO */
+
+.background {
+    position: fixed;
+    inset: 0;
+    z-index: -2;
+
+    background:
+        linear-gradient(
+            rgba(12, 5, 10, 0.68),
+            rgba(12, 5, 10, 0.88)
+        ),
+        url("Backround pacar.jpg");
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    transform: scale(1.02);
+}
+
+/* EFEK CAHAYA */
+
+.overlay {
+    position: fixed;
+    inset: 0;
+    z-index: -1;
+    background:
+        radial-gradient(
+            circle at center,
+            transparent,
+            rgba(0,0,0,0.35)
+        );
+}
+
+/* KONTEN UTAMA */
+
+.container {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 30px 20px;
+    text-align: center;
+}
+
+.content {
+    width: 100%;
+    max-width: 550px;
+    animation: fadeIn 1.5s ease;
+}
+
+.small-title {
+    font-size: 12px;
+    letter-spacing: 5px;
+    color: var(--pink);
+    text-transform: uppercase;
+    margin-bottom: 25px;
+}
+
+.heart {
+    font-size: 43px;
+    display: inline-block;
+    margin-bottom: 20px;
+    animation: heartbeat 1.5s infinite;
+}
+
+h1 {
+    font-size: clamp(35px, 9vw, 58px);
+    line-height: 1.2;
+    font-weight: normal;
+    margin-bottom: 20px;
+    text-shadow: 0 3px 20px rgba(0,0,0,0.5);
+}
+
+h1 span {
+    color: var(--pink);
+    font-style: italic;
+}
+
+.description {
+    font-family: Arial, sans-serif;
+    font-size: 14px;
+    line-height: 1.9;
+    color: rgba(255,255,255,0.85);
+    margin-bottom: 35px;
+}
+
+button {
+    border: 1px solid rgba(255,255,255,0.6);
+    background: rgba(165,42,75,0.65);
+    color: white;
+    padding: 15px 35px;
+    border-radius: 50px;
+    font-size: 13px;
+    letter-spacing: 2px;
+    cursor: pointer;
+    transition: 0.4s;
+    backdrop-filter: blur(10px);
+}
+
+button:hover {
+    background: #d64c75;
+    transform: translateY(-4px);
+    box-shadow: 0 5px 30px rgba(255,100,150,0.3);
+}
+
+/* SURAT */
+
+.letter {
+    display: none;
+    margin-top: 35px;
+    padding: 30px 25px;
+    border: 1px solid rgba(255,255,255,0.2);
+    border-radius: 18px;
+    background: rgba(20,10,16,0.65);
+    backdrop-filter: blur(15px);
+    animation: fadeIn 1s ease;
+    text-align: left;
+}
+
+.letter h2 {
+    text-align: center;
+    color: var(--pink);
+    font-size: 25px;
+    font-weight: normal;
+    margin-bottom: 25px;
+}
+
+.letter p {
+    font-family: Arial, sans-serif;
+    font-size: 14px;
+    line-height: 2;
+    color: #f9e9ee;
+    margin-bottom: 15px;
+}
+
+.signature {
+    text-align: right;
+    color: var(--pink);
+    font-style: italic;
+    margin-top: 25px;
+}
+
+/* FOOTER */
+
+footer {
+    margin-top: 40px;
+    font-family: Arial, sans-serif;
+    font-size: 10px;
+    letter-spacing: 3px;
+    color: rgba(255,255,255,0.55);
+}
+
+/* ANIMASI HATI */
+
+.floating-heart {
+    position: fixed;
+    bottom: -30px;
+    color: rgba(255,140,170,0.7);
+    pointer-events: none;
+    animation: floatUp linear forwards;
+    z-index: 2;
+}
+
+@keyframes floatUp {
+    0% {
+        transform: translateY(0) rotate(0deg);
+        opacity: 0;
+    }
+    20% {
+        opacity: 0.8;
+    }
+    100% {
+        transform: translateY(-110vh) rotate(360deg);
+        opacity: 0;
+    }
+}
+
+@keyframes heartbeat {
+    0%, 100% {
+        transform: scale(1);
+    }
+    50% {
+        transform: scale(1.2);
+    }
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(25px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* MOBILE */
+
+@media (max-width: 480px) {
+    .container {
+        padding: 25px 20px;
+    }
+
+    .letter {
+        padding: 25px 20px;
+    }
+
+    .description {
+        font-size: 13px;
+    }
+
+    footer {
+        font-size: 9px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<div class="background"></div>
+<div class="overlay"></div>
+
+<main class="container">
+
+    <section class="content">
+
+        <div class="small-title">
+            A little something for you
+        </div>
+
+        <div class="heart">♥</div>
+
+        <h1>
+            Untuk <span>Seseorang</span><br>
+            yang Istimewa
+        </h1>
+
+        <p class="description">
+            Ada banyak hal yang mungkin tidak selalu bisa
+            diungkapkan melalui kata-kata.
+            Namun, kali ini aku ingin menyampaikan
+            sedikit dari apa yang ada di dalam hati.
+        </p>
+
+        <button onclick="openLetter()" id="mainButton">
+            BUKA PESAN SPESIAL ♥
+        </button>
+
+        <div class="letter" id="letter">
+
+            <h2>Dear, Kamu ❤️</h2>
+
+            <p>
+                Hai, seseorang yang selalu punya tempat
+                tersendiri dalam cerita kehidupanku.
+            </p>
+
+            <p>
+                Aku mungkin bukan seseorang yang selalu
+                pandai menyampaikan perasaan.
+                Terkadang ada banyak hal yang hanya bisa
+                kusimpan dan tidak sempat kuungkapkan.
+            </p>
+
+            <p>
+                Terima kasih sudah hadir, menjadi bagian
+                dari hari-hariku, dan memberikan warna
+                dalam perjalanan yang sedang kita jalani.
+            </p>
+
+            <p>
+                Aku tidak menjanjikan bahwa setiap hari
+                akan selalu sempurna. Namun, aku berharap
+                kita bisa terus belajar memahami,
+                menghargai, dan menjaga satu sama lain.
+            </p>
+
+            <p>
+                Jika suatu saat dunia terasa melelahkan,
+                semoga kita tetap punya alasan untuk
+                saling menguatkan.
+            </p>
+
+            <p>
+                Karena bagiku, kebahagiaan bukan hanya
+                tentang seberapa indah sebuah cerita,
+                tetapi juga tentang siapa yang hadir
+                di dalamnya.
+            </p>
+
+            <p class="signature">
+                Dengan penuh rasa sayang,<br>
+                Seseorang yang menyayangimu. ♥
+            </p>
+
+        </div>
+
+        <footer>
+            MADE WITH LOVE • ONLY FOR YOU
+        </footer>
+
+    </section>
+
+</main>
+
+<script>
+
+// MEMBUKA SURAT
+
+function openLetter() {
+
+    const letter = document.getElementById("letter");
+    const button = document.getElementById("mainButton");
+
+    letter.style.display = "block";
+    button.style.display = "none";
+
+    letter.scrollIntoView({
+        behavior: "smooth",
+        block: "center"
+    });
+
+}
+
+// ANIMASI HATI MELAYANG
+
+function createHeart() {
+
+    const heart = document.createElement("div");
+
+    heart.className = "floating-heart";
+    heart.innerHTML = "♥";
+
+    heart.style.left = Math.random() * 100 + "vw";
+    heart.style.fontSize =
+        (Math.random() * 18 + 12) + "px";
+
+    heart.style.animationDuration =
+        (Math.random() * 5 + 5) + "s";
+
+    document.body.appendChild(heart);
+
+    setTimeout(() => {
+        heart.remove();
+    }, 10000);
+
+}
+
+setInterval(createHeart, 700);
+
+</script>
+
+</body>
+</html>
